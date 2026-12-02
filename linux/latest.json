@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.10.42",
-  "build": 2043,
+  "version": "1.10.43",
+  "build": 2044,
   "min_supported_build": 0,
-  "published_at": "2026-11-30T18:16:08Z",
+  "published_at": "2026-12-02T08:53:57Z",
   "notes_fa": "",
   "package": {
-    "url": "https://github.com/mrYasinHamidi/visiton_dashboard_app/releases/download/v1.10.42-2043/VisitonDashboard_1.10.42_2043_linux_x64.tar.gz",
+    "url": "https://github.com/mrYasinHamidi/visiton_dashboard_app/releases/download/v1.10.43-2044/VisitonDashboard_1.10.43_2044_linux_x64.tar.gz",
     "mirrors": [],
-    "size": 23701605,
-    "sha256": "62d666bcf0ccf5ade125b8d884921181632339b2fa4a0b4ae7d931d7b03ae1d0"
+    "size": 23713380,
+    "sha256": "ee8a8f8ae897529024f2a36377d64edde12381071acbfab9d1752f02a9ba26b3"
   }
 }
