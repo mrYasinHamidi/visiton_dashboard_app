@@ -1,16 +1,16 @@
 {
     "schema":  1,
-    "version":  "1.10.46",
-    "build":  2047,
+    "version":  "1.10.47",
+    "build":  2048,
     "min_supported_build":  0,
-    "published_at":  "2026-12-14T19:04:56Z",
+    "published_at":  "2026-12-16T11:27:27Z",
     "notes_fa":  "",
     "package":  {
-                    "url":  "https://github.com/mrYasinHamidi/visiton_dashboard_app/releases/download/v1.10.46-2047/VisitonDashboard_1.10.46_2047.zip",
+                    "url":  "https://github.com/mrYasinHamidi/visiton_dashboard_app/releases/download/v1.10.47-2048/VisitonDashboard_1.10.47_2048.zip",
                     "mirrors":  [
 
                                 ],
-                    "size":  47129241,
-                    "sha256":  "b1b6577a10777a95bfeabd5d78b9022348796b910747519101447c43df0ccf5f"
+                    "size":  47132309,
+                    "sha256":  "8733de1b9e0ff13aa53c953c35a8e460692ede555cab5da26c08ad3e2b0cf08c"
                 }
 }
